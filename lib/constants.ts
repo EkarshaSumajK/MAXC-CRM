@@ -1,0 +1,1 @@
+export const BRAND = { name: "MAXC CRM", initial: "M" };
